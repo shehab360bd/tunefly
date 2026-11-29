@@ -1,6 +1,10 @@
 {
-  "latestVersion": "1.0.2",
-  "latestVersionCode": 31,
+  "latestVersion": "1.0.3",
+  "latestVersionCode": 32,
   "apkUrl": "https://github.com/shehab360bd/tunefly/releases/download/stable/Tunefly.apk",
-  "notes": "First public release: songs and video search, charts from 100+ countries, podcasts and stories with speed and resume, downloads, in-app updates."
+  "notes": "New: Privacy Policy link in Settings, under About."
 }
+
+
+
+
