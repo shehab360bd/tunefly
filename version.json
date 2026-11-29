@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.3",
-  "latestVersionCode": 32,
+  "latestVersion": "1.0.4",
+  "latestVersionCode": 33,
   "apkUrl": "https://github.com/shehab360bd/tunefly/releases/download/stable/Tunefly.apk",
-  "notes": "New: Privacy Policy link in Settings, under About.",
-  "versionName": "1.0.3",
-  "versionCode": 32
+  "notes": "Usage counting switched on; update checker fix.",
+  "versionName": "1.0.4",
+  "versionCode": 33
 }
