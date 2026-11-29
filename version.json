@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.5.0",
+  "latestVersion": "1.0.2",
+  "latestVersionCode": 31,
   "apkUrl": "https://github.com/shehab360bd/tunefly/releases/download/stable/Tunefly.apk",
-  "notes": "VISIONOS playback, foreground notification, in-app updates"
+  "notes": "First public release: songs and video search, charts from 100+ countries, podcasts and stories with speed and resume, downloads, in-app updates."
 }
